@@ -1,4 +1,4 @@
-iHi there! 👋 I'm a Web Developer
+Hi there! 👋 I'm a Web Developer
 
 Building modern, responsive, and user-friendly digital experiences.
 
