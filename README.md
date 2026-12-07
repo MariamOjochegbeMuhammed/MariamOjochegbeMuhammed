@@ -1,4 +1,4 @@
-Hi there! 👋 I'm a Web Developer
+iHi there! 👋 I'm a Web Developer
 
 Building modern, responsive, and user-friendly digital experiences.
 
@@ -64,7 +64,7 @@ I'm excited about the possibilities of technology and look forward to building s
 
 I'm always open to connecting with fellow developers, collaborating on projects, and exploring new opportunities.
 
-- LinkedIn: https://www.linkedin.com/in/mariam-muhammed/ 
+- LinkedIn: https://www.linkedin.com/in/mariam-muhammed-43b07530a/
 - Email: mariamojochegbe@gmail.com
 
 ---
